@@ -30,9 +30,9 @@ I build evidence-backed infrastructure and platform projects around Kubernetes, 
 
 ### Portfolio taxonomy
 
-- **Featured engineering projects:** the repositories above, selected because they document the engineering problem, implementation scope, and retained validation evidence.
-- **Labs / experiments:** bounded repositories used to explore an architecture, delivery pattern, or operational workflow without overstating production reach.
-- **Learning / upstream forks:** repositories kept for study, comparison, or contribution flow; they are not treated here as portfolio proof unless they add original, evidenced engineering work.
+- **Featured engineering projects** are selected for their documented engineering decisions, implementation scope and validation evidence. A featured project can also be a lab.
+- **Labs / experiments** explore an architecture, delivery pattern or operational workflow within a defined scope.
+- **Learning / upstream forks** support study, comparison or contribution. Portfolio claims cover only original engineering work backed by evidence.
 
 ## Open-source & engineering resources
 
